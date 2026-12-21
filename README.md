@@ -11,8 +11,8 @@ termasuk profil ini.
 
 <br />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayamzbalie&show_icons=true&hide_border=true&card_width=420&bg_color=FFD60A&title_color=0F2A43&icon_color=0F2A43&text_color=141414&ring_color=FF8A00" alt="Statistik GitHub" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayamzbalie&layout=compact&hide_border=true&card_width=420&bg_color=0F2A43&title_color=FFD60A&text_color=FFF7D6" alt="Bahasa yang digunakan" />
+<img width="49%" height="200" src="https://github-readme-stats.vercel.app/api?username=ayamzbalie&show_icons=true&hide_border=true&card_width=420&bg_color=FFD60A&title_color=0F2A43&icon_color=0F2A43&text_color=141414&ring_color=FF8A00" alt="Statistik GitHub" />
+<img width="49%" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayamzbalie&layout=compact&langs_count=8&hide_border=true&card_width=420&bg_color=0F2A43&title_color=FFD60A&text_color=FFF7D6" alt="Bahasa yang digunakan" />
 
 <img width="99%" src="https://streak-stats.demolab.com?user=ayamzbalie&hide_border=true&card_width=848&background=FFF7D6&ring=FF8A00&fire=FF8A00&currStreakLabel=0F2A43&sideLabels=0F2A43&currStreakNum=141414&sideNums=141414&dates=8A6D00" alt="Streak kontribusi" />
 
