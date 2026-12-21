@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
+<rect width="420" height="200" rx="10" fill="#0F2A43"/>
+<g font-family="Segoe UI, Ubuntu, sans-serif">
+<text x="25" y="38" font-size="18" font-weight="700" fill="#FFD60A">Most Used Languages</text>
+<rect x="25" y="55" width="370" height="10" rx="5" fill="#2a4a6b"/>
+<rect x="25" y="55" width="337" height="10" rx="5" fill="#e34c26"/>
+<rect x="362" y="55" width="27" height="10" fill="#f1e05a"/>
+<g font-size="14" fill="#FFF7D6">
+<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 91.07%</text>
+<circle cx="227" cy="92" r="6" fill="#3572A5"/><text x="241" y="97">Python 0.81%</text>
+<circle cx="32" cy="122" r="6" fill="#f1e05a"/><text x="46" y="127">JavaScript 7.27%</text>
+<circle cx="227" cy="122" r="6" fill="#384d54"/><text x="241" y="127">Dockerfile 0.02%</text>
+<circle cx="32" cy="152" r="6" fill="#663399"/><text x="46" y="157">CSS 0.83%</text>
+</g></g></svg>
