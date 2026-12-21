@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.parse
+import json, os, re, time, urllib.request, urllib.parse
 from datetime import date, timedelta
 USER="ayamzbalie"; TOKEN=os.environ.get("GITHUB_TOKEN","")
 COLORS={"HTML":"#e34c26","JavaScript":"#f1e05a","CSS":"#663399","Python":"#3572A5","Dockerfile":"#384d54","TypeScript":"#3178c6","Rust":"#dea584","Go":"#00add8","Shell":"#89e051","Lua":"#000080","Java":"#b07219","Kotlin":"#a97bff","Dart":"#00b4ab","PHP":"#4f5d95"}
@@ -66,4 +66,9 @@ langs_svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" v
 {items}</g></g></svg>
 '''
 open("stats.svg","w").write(stats); open("langs.svg","w").write(langs_svg)
+# Bump cache-busting query in README so GitHub Camo fetches fresh cards
+ts=int(time.time()); readme=open("README.md").read()
+readme=re.sub(r"(stats\.svg)(\?v=\d+)?", rf"\1?v={ts}", readme)
+readme=re.sub(r"(langs\.svg)(\?v=\d+)?", rf"\1?v={ts}", readme)
+open("README.md","w").write(readme)
 print(stars,commits,prs,issues,contrib,top)
