@@ -11,8 +11,8 @@ termasuk profil ini.
 
 <br />
 
-<img width="49%" src="https://raw.githubusercontent.com/ayamzbalie/ayamzbalie/main/stats.svg" alt="Statistik GitHub" />
-<img width="49%" src="https://raw.githubusercontent.com/ayamzbalie/ayamzbalie/main/langs.svg" alt="Bahasa yang digunakan" />
+<img width="49%" src="https://raw.githubusercontent.com/ayamzbalie/ayamzbalie/main/stats.svg?v=1797824759" alt="Statistik GitHub" />
+<img width="49%" src="https://raw.githubusercontent.com/ayamzbalie/ayamzbalie/main/langs.svg?v=1797824759" alt="Bahasa yang digunakan" />
 
 <img width="99%" src="https://streak-stats.demolab.com?user=ayamzbalie&hide_border=true&card_width=848&background=FFF7D6&ring=FF8A00&fire=FF8A00&currStreakLabel=0F2A43&sideLabels=0F2A43&currStreakNum=141414&sideNums=141414&dates=8A6D00" alt="Streak kontribusi" />
 
