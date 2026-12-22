@@ -3,11 +3,11 @@
 <g font-family="Segoe UI, Ubuntu, sans-serif">
 <text x="25" y="38" font-size="18" font-weight="700" fill="#FFD60A">Most Used Languages</text>
 <rect x="25" y="55" width="370" height="10" rx="5" fill="#2a4a6b"/>
-<rect x="25.0" y="55" width="336.8" height="10" fill="#e34c26"/><rect x="361.8" y="55" width="26.9" height="10" fill="#f1e05a"/><rect x="388.7" y="55" width="3.2" height="10" fill="#3572A5"/><rect x="391.8" y="55" width="3.1" height="10" fill="#663399"/><rect x="394.9" y="55" width="0.1" height="10" fill="#384d54"/>
+<rect x="25.0" y="55" width="335.7" height="10" fill="#e34c26"/><rect x="360.7" y="55" width="27.7" height="10" fill="#f1e05a"/><rect x="388.4" y="55" width="3.4" height="10" fill="#663399"/><rect x="391.8" y="55" width="3.2" height="10" fill="#3572A5"/><rect x="394.9" y="55" width="0.1" height="10" fill="#384d54"/>
 <g font-size="14" fill="#FFF7D6">
-<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 91.02%</text>
-<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 7.27%</text>
-<circle cx="32" cy="122" r="6" fill="#3572A5"/><text x="46" y="127">Python 0.86%</text>
-<circle cx="227" cy="122" r="6" fill="#663399"/><text x="241" y="127">CSS 0.83%</text>
+<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 90.73%</text>
+<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 7.48%</text>
+<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 0.91%</text>
+<circle cx="227" cy="122" r="6" fill="#3572A5"/><text x="241" y="127">Python 0.86%</text>
 <circle cx="32" cy="152" r="6" fill="#384d54"/><text x="46" y="157">Dockerfile 0.02%</text>
 </g></g></svg>
