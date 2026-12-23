@@ -4,9 +4,9 @@
 <text x="25" y="38" font-size="18" font-weight="700" fill="#0F2A43">ayamzbalie's GitHub Stats</text>
 <g font-size="14" fill="#141414">
 <text x="25" y="72">Total Stars Earned:</text><text x="230" y="72" font-weight="700">0</text>
-<text x="25" y="97">Total Commits (last year):</text><text x="230" y="97" font-weight="700">196</text>
-<text x="25" y="122">Total PRs:</text><text x="230" y="122" font-weight="700">19</text>
-<text x="25" y="147">Total Issues:</text><text x="230" y="147" font-weight="700">23</text>
+<text x="25" y="97">Total Commits (last year):</text><text x="230" y="97" font-weight="700">246</text>
+<text x="25" y="122">Total PRs:</text><text x="230" y="122" font-weight="700">25</text>
+<text x="25" y="147">Total Issues:</text><text x="230" y="147" font-weight="700">29</text>
 <text x="25" y="172">Contributed to (last year):</text><text x="230" y="172" font-weight="700">0</text>
 </g>
 <circle cx="345" cy="115" r="42" fill="none" stroke="#FF8A00" stroke-width="6" stroke-opacity="0.35"/>
