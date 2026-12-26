@@ -3,12 +3,12 @@
 <g font-family="Segoe UI, Ubuntu, sans-serif">
 <text x="25" y="38" font-size="18" font-weight="700" fill="#FFD60A">Most Used Languages</text>
 <rect x="25" y="55" width="370" height="10" rx="5" fill="#2a4a6b"/>
-<rect x="25.0" y="55" width="327.8" height="10" fill="#e34c26"/><rect x="352.8" y="55" width="28.8" height="10" fill="#f1e05a"/><rect x="381.6" y="55" width="4.7" height="10" fill="#663399"/><rect x="386.3" y="55" width="4.0" height="10" fill="#3572A5"/><rect x="390.3" y="55" width="4.0" height="10" fill="#3178c6"/><rect x="394.2" y="55" width="0.7" height="10" fill="#8b949e"/>
+<rect x="25.0" y="55" width="325.2" height="10" fill="#e34c26"/><rect x="350.2" y="55" width="30.1" height="10" fill="#f1e05a"/><rect x="380.3" y="55" width="5.2" height="10" fill="#663399"/><rect x="385.5" y="55" width="4.0" height="10" fill="#3572A5"/><rect x="389.5" y="55" width="3.9" height="10" fill="#3178c6"/><rect x="393.4" y="55" width="0.8" height="10" fill="#00add8"/>
 <g font-size="14" fill="#FFF7D6">
-<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 88.59%</text>
-<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 7.78%</text>
-<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 1.27%</text>
-<circle cx="227" cy="122" r="6" fill="#3572A5"/><text x="241" y="127">Python 1.09%</text>
-<circle cx="32" cy="152" r="6" fill="#3178c6"/><text x="46" y="157">TypeScript 1.07%</text>
-<circle cx="227" cy="152" r="6" fill="#8b949e"/><text x="241" y="157">C 0.18%</text>
+<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 87.90%</text>
+<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 8.12%</text>
+<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 1.41%</text>
+<circle cx="227" cy="122" r="6" fill="#3572A5"/><text x="241" y="127">Python 1.08%</text>
+<circle cx="32" cy="152" r="6" fill="#3178c6"/><text x="46" y="157">TypeScript 1.06%</text>
+<circle cx="227" cy="152" r="6" fill="#00add8"/><text x="241" y="157">Go 0.22%</text>
 </g></g></svg>
