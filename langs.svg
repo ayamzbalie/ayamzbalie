@@ -3,12 +3,12 @@
 <g font-family="Segoe UI, Ubuntu, sans-serif">
 <text x="25" y="38" font-size="18" font-weight="700" fill="#FFD60A">Most Used Languages</text>
 <rect x="25" y="55" width="370" height="10" rx="5" fill="#2a4a6b"/>
-<rect x="25.0" y="55" width="322.1" height="10" fill="#e34c26"/><rect x="347.1" y="55" width="30.7" height="10" fill="#f1e05a"/><rect x="377.8" y="55" width="5.7" height="10" fill="#663399"/><rect x="383.5" y="55" width="3.9" height="10" fill="#3572A5"/><rect x="387.4" y="55" width="3.9" height="10" fill="#3178c6"/><rect x="391.3" y="55" width="2.1" height="10" fill="#dea584"/>
+<rect x="25.0" y="55" width="320.7" height="10" fill="#e34c26"/><rect x="345.7" y="55" width="31.2" height="10" fill="#f1e05a"/><rect x="376.9" y="55" width="6.1" height="10" fill="#663399"/><rect x="383.0" y="55" width="4.0" height="10" fill="#3572A5"/><rect x="386.9" y="55" width="3.9" height="10" fill="#3178c6"/><rect x="390.8" y="55" width="2.1" height="10" fill="#dea584"/>
 <g font-size="14" fill="#FFF7D6">
-<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 87.05%</text>
-<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 8.29%</text>
-<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 1.55%</text>
-<circle cx="227" cy="122" r="6" fill="#3572A5"/><text x="241" y="127">Python 1.07%</text>
+<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 86.67%</text>
+<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 8.44%</text>
+<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 1.64%</text>
+<circle cx="227" cy="122" r="6" fill="#3572A5"/><text x="241" y="127">Python 1.08%</text>
 <circle cx="32" cy="152" r="6" fill="#3178c6"/><text x="46" y="157">TypeScript 1.05%</text>
-<circle cx="227" cy="152" r="6" fill="#dea584"/><text x="241" y="157">Rust 0.57%</text>
+<circle cx="227" cy="152" r="6" fill="#dea584"/><text x="241" y="157">Rust 0.56%</text>
 </g></g></svg>
