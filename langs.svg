@@ -3,12 +3,12 @@
 <g font-family="Segoe UI, Ubuntu, sans-serif">
 <text x="25" y="38" font-size="18" font-weight="700" fill="#FFD60A">Most Used Languages</text>
 <rect x="25" y="55" width="370" height="10" rx="5" fill="#2a4a6b"/>
-<rect x="25.0" y="55" width="310.0" height="10" fill="#e34c26"/><rect x="335.0" y="55" width="33.9" height="10" fill="#f1e05a"/><rect x="368.9" y="55" width="7.5" height="10" fill="#663399"/><rect x="376.4" y="55" width="6.3" height="10" fill="#3178c6"/><rect x="382.7" y="55" width="4.7" height="10" fill="#3572A5"/><rect x="387.4" y="55" width="2.2" height="10" fill="#8b949e"/>
+<rect x="25.0" y="55" width="308.0" height="10" fill="#e34c26"/><rect x="333.0" y="55" width="34.4" height="10" fill="#f1e05a"/><rect x="367.4" y="55" width="7.8" height="10" fill="#663399"/><rect x="375.2" y="55" width="6.2" height="10" fill="#3178c6"/><rect x="381.4" y="55" width="4.7" height="10" fill="#3572A5"/><rect x="386.1" y="55" width="3.3" height="10" fill="#dea584"/>
 <g font-size="14" fill="#FFF7D6">
-<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 83.79%</text>
-<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 9.17%</text>
-<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 2.01%</text>
-<circle cx="227" cy="122" r="6" fill="#3178c6"/><text x="241" y="127">TypeScript 1.70%</text>
-<circle cx="32" cy="152" r="6" fill="#3572A5"/><text x="46" y="157">Python 1.28%</text>
-<circle cx="227" cy="152" r="6" fill="#8b949e"/><text x="241" y="157">C++ 0.61%</text>
+<circle cx="32" cy="92" r="6" fill="#e34c26"/><text x="46" y="97">HTML 83.23%</text>
+<circle cx="227" cy="92" r="6" fill="#f1e05a"/><text x="241" y="97">JavaScript 9.31%</text>
+<circle cx="32" cy="122" r="6" fill="#663399"/><text x="46" y="127">CSS 2.10%</text>
+<circle cx="227" cy="122" r="6" fill="#3178c6"/><text x="241" y="127">TypeScript 1.69%</text>
+<circle cx="32" cy="152" r="6" fill="#3572A5"/><text x="46" y="157">Python 1.27%</text>
+<circle cx="227" cy="152" r="6" fill="#dea584"/><text x="241" y="157">Rust 0.90%</text>
 </g></g></svg>
